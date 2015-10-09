@@ -14,8 +14,6 @@
 ## Usage ##
 
 ```
-#!shell
-
 python vpn_no_vpn.py --serverInstance=[] --pcapsFile=[] --extraString=[] --sameInstance=[]
 ```
 ## Arguments ##
