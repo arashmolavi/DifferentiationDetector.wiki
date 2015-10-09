@@ -1,4 +1,3 @@
-# **Instructions on running back-to-back replays** #
 
 * * *
 
