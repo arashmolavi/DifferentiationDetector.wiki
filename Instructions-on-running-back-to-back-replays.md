@@ -35,8 +35,6 @@ You should do the following:
 
 2. Create a text file that looks like below and pass it to --pcapsFile
 ```
-#!shell
-
 /MyDir/youtube_144p/
 /MyDir/skype_audio_10secs/
 ```
@@ -87,8 +85,6 @@ Next, we describe mandatory and optional arguments.
 * **--VPNint**: this is the interface which tcpdump runs on for replays over vpn (it's the interface of the tun device. It's usually something like tun0). If replay server is NOT running on the same machine as the meddle server, then use the same interface as you've used for NoVPNint (i.e. eth0 in above example)
 * **--pcap_folder**: This is either the path to the folder containing parsed objects, or a text file where each line is path to a folder containing parsed objects (loading multiple folders). ***IMPORTANT: if you're running vpn_no_vpn.py on the client-side, you MUST load non-random and random parsed folders for each app you want to replay. So you should feed a text file to this argument which looks like this:***
 ```
-#!shell
-
 /Users/arash/myPcapFolders/youtube_144p/
 /Users/arash/myPcapFolders/youtube_144p_random/
 /Users/arash/myPcapFolders/skype_audio_10secs/
@@ -117,8 +113,6 @@ The config file (config.cfg) already point to a file with correct format and loa
 Every time the client finishes a set of back-to-back replays, it send a request to analyzer server asking it to analyze for results (this is done in **vpn_no_vpn.py** at the end of each replay set). Client can also send requests to this server to receive results for previously analyzed replays.
 
 ```
-#!shell
-
 sudo python replay_analyzerServer.py --ConfigFile=configs.cfg
 ```
 
