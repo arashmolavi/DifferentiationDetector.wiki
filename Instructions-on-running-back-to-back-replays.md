@@ -1,9 +1,3 @@
-
-* * *
-
-[TOC]
-
-* * *
 # Goal #
 Run a single replay between the client and server. Steps are:
 
