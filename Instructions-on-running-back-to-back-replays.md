@@ -68,8 +68,6 @@ Before running any replays, you should make sure your replay and analyzer server
 ## Replay server ##
 
 ```
-#!shell
-
 sudo python replay_server.py --ConfigFile=configs.cfg
 ```
 
